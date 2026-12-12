@@ -1,0 +1,27 @@
+{
+  "name": "mis-mods",
+  "description": "Mods para Claude Code: campanita, línea de uso con Clawd y panel de agentes.",
+  "owner": {
+    "name": "Nikolai"
+  },
+  "plugins": [
+    {
+      "name": "linea-uso",
+      "description": "Una sola línea de colores sobre el prompt: uso 5h y 7d (con la hora en que se reinician), contexto, gasto de la sesión y caché, con Clawd que duerme cuando no usas Claude y se despierta cuando trabaja.",
+      "version": "0.3.0",
+      "source": "./linea-uso"
+    },
+    {
+      "name": "panel-agentes",
+      "description": "Un panel con una tarjeta por subagente, con Clawd y su ropita, modelo, progreso y barra de color; un botón \"Ver agentes\" sobre el prompt, \"Limpiar terminados\" y un aviso cuando terminan todos. /agentes lo abre.",
+      "version": "0.6.0",
+      "source": "./panel-agentes"
+    },
+    {
+      "name": "campanita",
+      "description": "Suena una campanita cuando Claude termina de responder, y dos toques cuando te necesita (te pide permiso o te pregunta algo). /campanita la apaga o la prende.",
+      "version": "0.2.0",
+      "source": "./campanita"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "linea-uso",
+  "version": "0.3.0",
+  "description": "Una sola línea de colores sobre el prompt: uso 5h y 7d (con la hora en que se reinician), contexto, gasto de la sesión y caché, con Clawd que duerme cuando no usas Claude y se despierta cuando trabaja.",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

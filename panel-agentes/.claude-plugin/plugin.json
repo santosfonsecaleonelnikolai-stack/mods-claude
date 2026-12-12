@@ -1,0 +1,7 @@
+{
+  "name": "panel-agentes",
+  "version": "0.6.0",
+  "description": "Un panel con una tarjeta por subagente, con Clawd y su ropita, modelo, progreso y barra de color; un botón \"Ver agentes\" sobre el prompt, \"Limpiar terminados\" y un aviso cuando terminan todos. /agentes lo abre.",
+  "types": "./types/index.d.ts",
+  "license": "MIT"
+}

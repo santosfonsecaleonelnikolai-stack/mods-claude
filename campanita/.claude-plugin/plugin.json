@@ -1,0 +1,6 @@
+{
+  "name": "campanita",
+  "version": "0.2.0",
+  "description": "Suena una campanita cuando Claude termina de responder, y dos toques cuando te necesita (te pide permiso o te pregunta algo). /campanita la apaga o la prende.",
+  "license": "MIT"
+}

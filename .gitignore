@@ -1,0 +1,11 @@
+# Respaldos locales de versiones anteriores
+_respaldo/
+# Lo que escribe Claude Code al cargar un mod
+.claude-plugin/types/
+.mcpb-cache/
+# Sistema y editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.log
